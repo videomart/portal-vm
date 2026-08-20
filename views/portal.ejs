@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portal Videomart</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Portal Videomart</h1>
+    <form method="POST" action="/logout">
+      <span class="user-badge"><%= username %></span>
+      <button type="submit" class="btn-ghost">Sair</button>
+    </form>
+  </header>
+
+  <main class="content">
+    <% services.forEach(function(group) { %>
+      <section class="group">
+        <h2><%= group.categoria %></h2>
+        <div class="grid">
+          <% group.items.forEach(function(item) { %>
+            <a class="card" href="<%= item.url %>" target="_blank" rel="noopener noreferrer">
+              <div class="card-title"><%= item.nome %></div>
+              <div class="card-desc"><%= item.desc %></div>
+              <div class="card-url"><%= item.url.replace(/^https?:\/\//, '') %></div>
+            </a>
+          <% }); %>
+        </div>
+      </section>
+    <% }); %>
+  </main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+services:
+  portal-vm:
+    build: .
+    container_name: portal-vm
+    restart: unless-stopped
+    environment:
+      PORT: 3000
+      NODE_ENV: production
+      SESSION_SECRET: ${SESSION_SECRET}
+      ADMIN_USER: ${ADMIN_USER}
+      ADMIN_PASSWORD_HASH: ${ADMIN_PASSWORD_HASH}
+      VIRTUAL_HOST: ${VIRTUAL_HOST:-portal.tvtupi.com.br}
+      VIRTUAL_PORT: 3000
+      LETSENCRYPT_HOST: ${LETSENCRYPT_HOST:-portal.tvtupi.com.br}
+      LETSENCRYPT_EMAIL: ${LETSENCRYPT_EMAIL}
+    networks:
+      - default
+      - tvplay-web_default
+
+networks:
+  default: {}
+  tvplay-web_default:
+    external: true
