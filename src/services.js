@@ -15,7 +15,7 @@ module.exports = [
       { nome: "RTMP/HLS Player", url: "https://rtmp.tvtupi.com.br", desc: "Player HLS ao vivo" },
       { nome: "SCTE-35 Monitor", url: "https://streaming.tvtupi.com.br/admin", desc: "Painel admin + cues SCTE-35 (Basic Auth)" },
       { nome: "TVPlay Web", url: "https://vps2.tvtupi.com.br", desc: "Streaming / VOD" },
-      { nome: "MinIO Console", url: "http://vps2.tvtupi.com.br:9001", desc: "Storage (buckets do TVPlay) — sem HTTPS" },
+      { nome: "MinIO Console", url: "http://tvtupi.com.br:9001", desc: "Storage (buckets do TVPlay) — sem HTTPS" },
     ],
   },
   {
