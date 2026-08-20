@@ -7,7 +7,6 @@ module.exports = [
     items: [
       { nome: "Site TV Tupi", url: "https://tvtupi.com.br", desc: "Site público" },
       { nome: "TV Tupi Admin", url: "https://admin.tvtupi.com.br", desc: "Painel administrativo" },
-      { nome: "TV Tupi API", url: "https://api.tvtupi.com.br", desc: "Backend / API" },
     ],
   },
   {
