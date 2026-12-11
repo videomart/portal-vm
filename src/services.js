@@ -22,7 +22,7 @@ module.exports = [
     categoria: "Gestão Videomart",
     items: [
       { nome: "VM2026", url: "https://vm2026.avideomart.com.br", desc: "Sistema de gestão Videomart" },
-      { nome: "phpMyAdmin (VM2026)", url: "https://phpmyadmin-vm2026.avideomart.com.br", desc: "Administração do banco MySQL" },
+      { nome: "Adminer (CRM)", url: "https://phpmyadmin-crm.avideomart.com.br", desc: "Administração do banco MySQL" },
       { nome: "EasyMoney", url: "https://contas.tvtupi.com.br", desc: "Sistema financeiro" },
     ],
   },
